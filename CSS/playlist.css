@@ -1,0 +1,73 @@
+.playlist-header {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 50px;
+}
+
+.playlist-header img {
+  width: 220px;
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.playlist-header h2 {
+  font-size: 2.5rem;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+@media (max-width: 1023px) and (min-width: 768px) {
+  header {
+    padding: 15px 30px;
+  }
+  nav ul {
+    gap: 15px;
+  }
+  .playlist-header {
+    gap: 20px;
+    padding: 30px;
+  }
+  .playlist-header h2 {
+    font-size: 2rem;
+  }
+  .songs {
+    padding: 30px;
+  }
+}
+
+@media (max-width: 767px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+    padding: 15px 20px;
+  }
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-top: 15px;
+  }
+  .playlist-header {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+  .playlist-header img {
+    width: 70%;
+  }
+  .playlist-header h2 {
+    font-size: 1.8rem;
+  }
+  .songs {
+    padding: 20px;
+  }
+  .songs li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}

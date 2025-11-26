@@ -1,0 +1,86 @@
+main {
+  flex: 1;
+  padding: 30px;
+}
+
+img.cover {
+  display: block;
+  max-width: 300px;
+  width: 100%;
+  margin: 0 auto 20px;
+  border-radius: 10px;
+}
+
+h1 {
+  text-align: center;
+  color: #1DB954;
+}
+
+.band-description {
+  text-align: center;
+  margin: 15px 0 30px;
+  color: #b3b3b3;
+  font-size: 1rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.lyrics {
+  white-space: pre-wrap;
+  line-height: 1.6;
+  margin: 20px 0;
+}
+
+.video-container, .audio-container {
+  text-align: center;
+  margin: 20px 0;
+}
+
+audio {
+  width: 100%;
+  max-width: 500px;
+  outline: none;
+  border-radius: 10px;
+}
+
+a {
+  color: #1DB954;
+  text-decoration: none;
+}
+
+@media (max-width: 1023px) and (min-width: 768px) {
+  main {
+    padding: 20px;
+  }
+  .band-description {
+    font-size: 0.95rem;
+    padding: 0 10px;
+  }
+  h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 767px) {
+  header, footer {
+    padding: 15px;
+  }
+  main {
+    padding: 15px;
+  }
+  img.cover {
+    max-width: 90%;
+  }
+  h1 {
+    font-size: 1.6rem;
+  }
+  .band-description {
+    font-size: 0.9rem;
+    padding: 0 10px;
+  }
+  .lyrics {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+}

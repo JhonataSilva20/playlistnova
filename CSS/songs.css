@@ -1,0 +1,22 @@
+.songs {
+    padding: 50px;
+  }
+  
+  .songs ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .songs li {
+    padding: 12px;
+    border-bottom: 1px solid #282828;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  
+  .songs li:hover {
+    background: #1c1c1c;
+  }
+  
